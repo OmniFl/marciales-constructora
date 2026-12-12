@@ -1,309 +1,88 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marciales Constructora - Reformas Córdoba</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marciales Constructora | Reformas en Córdoba</title>
+<meta name="description" content="Reformas de baños, cocinas y viviendas completas en Córdoba. Presupuesto gratuito.">
+<link rel="canonical" href="https://omnifl.github.io/marciales-constructora/">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:url" content="https://omnifl.github.io/marciales-constructora/">
+<meta property="og:title" content="Marciales Constructora | Reformas en Córdoba"><meta property="og:description" content="Reformas de baños, cocinas y viviendas completas en Córdoba. Presupuesto gratuito.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "Marciales Constructora", "url": "https://omnifl.github.io/marciales-constructora/", "telephone": "+34675135160", "email": "marcialesconstructora@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Córdoba", "addressCountry": "ES"}, "areaServed": "Córdoba y provincia", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}, "knowsAbout": ["Reformas de baño", "Reformas de cocina", "Reformas integrales", "Pintura", "Electricidad", "Fontanería"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--negro:#0a0a0a;--negro2:#141414;--negro3:#1e1e1e;--dorado:#c9a227;--dorado2:#e8b830;--blanco:#f5f5f0;--gris:#888}
+:root{--cal:#f5f6f3;--tinta:#14222b;--anil:#1d4266;--albero:#d49a35;--linea:#d5dad6}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',sans-serif;background:var(--negro);color:var(--blanco);overflow-x:hidden}
-/* HEADER */
-header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(10,10,10,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,39,.2);padding:0 5%}
-.header-inner{display:flex;align-items:center;justify-content:space-between;height:75px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo-icon{width:45px;height:45px;background:linear-gradient(135deg,var(--dorado),var(--dorado2));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--negro)}
-.logo-text{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--blanco)}
-.logo-text span{color:var(--dorado);display:block;font-size:.65rem;font-family:'Inter',sans-serif;font-weight:400;letter-spacing:2px;text-transform:uppercase}
-nav{display:flex;align-items:center;gap:5px}
-nav a{color:rgba(245,245,240,.8);text-decoration:none;padding:8px 16px;border-radius:6px;font-size:.88rem;transition:.3s}
-nav a:hover{color:var(--dorado);background:rgba(201,162,39,.08)}
-.nav-cta{background:var(--dorado)!important;color:var(--negro)!important;font-weight:600!important;padding:9px 22px!important;border-radius:6px!important}
-.nav-cta:hover{background:var(--dorado2)!important;transform:translateY(-1px)}
-/* HERO */
-#inicio{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:100px 5% 60px}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),url(https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600) center/cover no-repeat}
-.hero-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(201,162,39,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,162,39,.04) 1px,transparent 1px);background-size:80px 80px}
-.hero-content{position:relative;z-index:2;max-width:900px;text-align:center}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.3);color:var(--dorado);padding:8px 20px;border-radius:50px;font-size:.8rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:30px}
-.hero-content h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:1.1;margin-bottom:25px;color:var(--blanco)}
-.hero-content h1 span{color:var(--dorado)}
-.hero-content p{font-size:1.1rem;color:var(--gris);line-height:1.8;max-width:600px;margin:0 auto 40px}
-.hero-btns{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-bottom:60px}
-.btn-gold{background:linear-gradient(135deg,var(--dorado),var(--dorado2));color:var(--negro);padding:15px 35px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.3s;display:inline-flex;align-items:center;gap:10px}
-.btn-gold:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(201,162,39,.4)}
-.btn-ghost{background:transparent;color:var(--dorado);padding:15px 35px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid rgba(201,162,39,.5);transition:.3s;display:inline-flex;align-items:center;gap:10px}
-.btn-ghost:hover{background:rgba(201,162,39,.1);border-color:var(--dorado);transform:translateY(-3px)}
-.hero-stats{display:flex;gap:0;justify-content:center;border:1px solid rgba(201,162,39,.2);border-radius:12px;overflow:hidden;background:rgba(20,20,20,.8);backdrop-filter:blur(10px)}
-.hero-stat{padding:25px 40px;text-align:center;border-right:1px solid rgba(201,162,39,.15)}
-.hero-stat:last-child{border-right:none}
-.hero-stat .num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--dorado);display:block;line-height:1}
-.hero-stat .lbl{font-size:.75rem;color:var(--gris);text-transform:uppercase;letter-spacing:1px;margin-top:5px}
-/* SECCIONES */
-section{padding:100px 5%}
-.container{max-width:1200px;margin:0 auto}
-.section-label{display:inline-block;font-size:.75rem;text-transform:uppercase;letter-spacing:3px;color:var(--dorado);margin-bottom:12px}
-.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--blanco);margin-bottom:15px}
-.section-title span{color:var(--dorado)}
-.section-sub{color:var(--gris);font-size:1rem;line-height:1.7;max-width:550px}
-.divider{width:50px;height:2px;background:linear-gradient(90deg,var(--dorado),transparent);margin:20px 0}
-/* SERVICIOS */
-#servicios{background:var(--negro2)}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:50px}
-.service-card{background:var(--negro3);border:1px solid rgba(201,162,39,.15);border-radius:12px;padding:35px;transition:.4s;position:relative;overflow:hidden}
-.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--dorado),transparent);transform:scaleX(0);transition:.4s}
-.service-card:hover{border-color:rgba(201,162,39,.4);transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.service-card:hover::before{transform:scaleX(1)}
-.service-icon{width:60px;height:60px;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.2);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;transition:.4s}
-.service-card:hover .service-icon{background:rgba(201,162,39,.2);border-color:rgba(201,162,39,.4)}
-.service-icon i{font-size:1.5rem;color:var(--dorado)}
-.service-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--blanco);margin-bottom:12px}
-.service-card p{font-size:.9rem;color:var(--gris);line-height:1.7}
-/* STATS */
-#estadisticas{background:linear-gradient(135deg,var(--negro2),var(--negro3));border-top:1px solid rgba(201,162,39,.1);border-bottom:1px solid rgba(201,162,39,.1)}
-.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;text-align:center}
-.stat-item i{font-size:2rem;color:rgba(201,162,39,.3);margin-bottom:15px}
-.stat-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:700;color:var(--dorado);display:block;line-height:1}
-.stat-lbl{font-size:.85rem;color:var(--gris);text-transform:uppercase;letter-spacing:1px;margin-top:8px}
-/* NOSOTROS */
-#nosotros{background:var(--negro)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.about-visual{position:relative;height:450px}
-.about-box1{position:absolute;top:0;left:0;width:70%;height:70%;background:linear-gradient(135deg,var(--negro2),var(--negro3));border:1px solid rgba(201,162,39,.2);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px}
-.about-box1 i{font-size:4rem;color:rgba(201,162,39,.3)}
-.about-box1 span{color:var(--gris);font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
-.about-box2{position:absolute;bottom:0;right:0;width:55%;background:linear-gradient(135deg,var(--dorado),var(--dorado2));border-radius:12px;padding:30px;text-align:center}
-.about-box2 .big{font-family:'Playfair Display',serif;font-size:3rem;font-weight:700;color:var(--negro);line-height:1}
-.about-box2 .small{font-size:.8rem;color:rgba(10,10,10,.7);margin-top:5px;text-transform:uppercase;letter-spacing:1px}
-.about-text h2{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--blanco);margin-bottom:20px;line-height:1.2}
-.about-text h2 span{color:var(--dorado)}
-.about-text p{color:var(--gris);line-height:1.8;margin-bottom:18px;font-size:.95rem}
-.about-features{display:flex;flex-direction:column;gap:12px;margin:25px 0}
-.about-feature{display:flex;align-items:center;gap:12px;color:var(--blanco);font-size:.9rem}
-.about-feature i{color:var(--dorado);width:20px}
-/* CONTACTO */
-#contacto{background:var(--negro2)}
-.contact-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:60px;align-items:start;margin-top:50px}
-.contact-info-items{display:flex;flex-direction:column;gap:15px;margin-top:25px}
-.contact-item{display:flex;align-items:center;gap:15px;padding:20px;background:var(--negro3);border:1px solid rgba(201,162,39,.1);border-radius:10px;transition:.3s}
-.contact-item:hover{border-color:rgba(201,162,39,.3)}
-.contact-item-icon{width:45px;height:45px;background:rgba(201,162,39,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.contact-item-icon i{color:var(--dorado);font-size:1.1rem}
-.contact-item-text span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--dorado);margin-bottom:3px}
-.contact-item-text a,.contact-item-text p{color:var(--blanco);text-decoration:none;font-size:.9rem;margin:0}
-.contact-form-box{background:var(--negro3);border:1px solid rgba(201,162,39,.15);border-radius:16px;padding:40px}
-.contact-form-box h3{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--blanco);margin-bottom:25px}
-.form-group{margin-bottom:18px}
-.form-group label{display:block;font-size:.8rem;color:var(--gris);margin-bottom:7px;text-transform:uppercase;letter-spacing:.5px}
-.form-group input,.form-group textarea,.form-group select{width:100%;padding:13px 16px;background:rgba(255,255,255,.04);border:1px solid rgba(201,162,39,.2);border-radius:8px;color:var(--blanco);font-family:'Inter',sans-serif;font-size:.9rem;transition:.3s;outline:none}
-.form-group input:focus,.form-group textarea:focus{border-color:var(--dorado);background:rgba(201,162,39,.05)}
-.form-group textarea{height:120px;resize:vertical}
-.form-group select option{background:var(--negro2)}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.btn-submit{width:100%;padding:15px;background:linear-gradient(135deg,var(--dorado),var(--dorado2));color:var(--negro);border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer;transition:.3s;display:flex;align-items:center;justify-content:center;gap:10px;font-family:'Inter',sans-serif}
-.btn-submit:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,162,39,.4)}
-/* FOOTER */
-footer{background:#050505;border-top:1px solid rgba(201,162,39,.15);padding:70px 5% 25px}
-.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:50px}
-.footer-logo{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--dorado);font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:15px}
-.footer-desc{color:var(--gris);font-size:.87rem;line-height:1.8;margin-bottom:20px}
-.footer-social{display:flex;gap:10px}
-.social-link{width:38px;height:38px;background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--gris);text-decoration:none;transition:.3s}
-.social-link:hover{background:rgba(201,162,39,.15);color:var(--dorado);border-color:rgba(201,162,39,.4)}
-.footer-col h4{font-size:.85rem;text-transform:uppercase;letter-spacing:2px;color:var(--dorado);margin-bottom:20px}
-.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
-.footer-links a{color:var(--gris);text-decoration:none;font-size:.87rem;transition:.3s;display:flex;align-items:center;gap:8px}
-.footer-links a:hover{color:var(--dorado)}
-.footer-contact-list{display:flex;flex-direction:column;gap:12px}
-.footer-contact-item{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--gris)}
-.footer-contact-item i{color:var(--dorado);margin-top:2px;flex-shrink:0}
-.footer-bottom{max-width:1200px;margin:0 auto;padding-top:25px;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.footer-bottom p{font-size:.82rem;color:rgba(255,255,255,.3)}
-/* WHATSAPP */
-.wa-btn{position:fixed;bottom:30px;right:30px;z-index:999;width:60px;height:60px;background:linear-gradient(135deg,#25d366,#128c7e);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;color:#fff;text-decoration:none;box-shadow:0 8px 25px rgba(37,211,102,.4);animation:wapulse 2.5s infinite}
-@keyframes wapulse{0%,100%{box-shadow:0 8px 25px rgba(37,211,102,.4)}50%{box-shadow:0 8px 40px rgba(37,211,102,.7)}}
-/* RESPONSIVE */
-@media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-visual{height:250px;margin-bottom:40px}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.hero-stats{flex-wrap:wrap}.hero-stat{padding:20px 25px}.form-row{grid-template-columns:1fr}}
-@media(max-width:768px){nav a:not(.nav-cta){display:none}.hero-content h1{font-size:2.2rem}}
-</style>
-</head>
-<body>
-<header>
-  <div class="header-inner">
-    <a href="#inicio" class="logo">
-      <div class="logo-icon"><i class="fas fa-hard-hat"></i></div>
-      <div class="logo-text">Marciales<span>Constructora · Reformas</span></div>
-    </a>
-    <nav>
-      <a href="#servicios">Servicios</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#estadisticas">Resultados</a>
-      <a href="#contacto" class="nav-cta">Presupuesto Gratis</a>
-    </nav>
-  </div>
-</header>
-<section id="inicio">
-  <div class="hero-bg"></div>
-  <div class="hero-lines"></div>
-  <div class="hero-content">
-    <div class="hero-badge"><i class="fas fa-award"></i> Empresa de Confianza en Córdoba</div>
-    <h1>Reformas que <span>Transforman</span><br>tu Hogar</h1>
-    <p>Más de 15 años construyendo hogares y negocios en Córdoba. Calidad, elegancia y profesionalismo en cada obra.</p>
-    <div class="hero-btns">
-      <a href="#contacto" class="btn-gold"><i class="fas fa-calculator"></i>Presupuesto Gratis</a>
-      <a href="tel:675135160" class="btn-ghost"><i class="fas fa-phone"></i>675 135 160</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hero-stat"><span class="num">+500</span><span class="lbl">Obras</span></div>
-      <div class="hero-stat"><span class="num">15+</span><span class="lbl">Años</span></div>
-      <div class="hero-stat"><span class="num">98%</span><span class="lbl">Satisfacción</span></div>
-      <div class="hero-stat"><span class="num">24h</span><span class="lbl">Respuesta</span></div>
-    </div>
-  </div>
-</section>
-<section id="servicios">
-  <div class="container">
-    <span class="section-label">// Nuestros Servicios</span>
-    <h2 class="section-title">Lo que <span>Hacemos</span></h2>
-    <div class="divider"></div>
-    <p class="section-sub">Especialistas en todo tipo de reformas residenciales y comerciales con los mejores materiales.</p>
-    <div class="services-grid">
-      <div class="service-card"><div class="service-icon"><i class="fas fa-bath"></i></div><h3>Reformas de Baño</h3><p>Transformamos tu baño con diseños modernos, materiales premium y acabados de lujo.</p></div>
-      <div class="service-card"><div class="service-icon"><i class="fas fa-utensils"></i></div><h3>Reformas de Cocina</h3><p>Cocinas funcionales y elegantes con mobiliario a medida y electrodomésticos integrados.</p></div>
-      <div class="service-card"><div class="service-icon"><i class="fas fa-home"></i></div><h3>Reforma Integral</h3><p>Renovación completa de viviendas con proyecto personalizado y control total de obra.</p></div>
-      <div class="service-card"><div class="service-icon"><i class="fas fa-paint-roller"></i></div><h3>Pintura y Decoración</h3><p>Interior y exterior con técnicas decorativas avanzadas y pinturas de primera calidad.</p></div>
-      <div class="service-card"><div class="service-icon"><i class="fas fa-bolt"></i></div><h3>Electricidad</h3><p>Instalaciones eléctricas completas, domótica y certificaciones oficiales garantizadas.</p></div>
-      <div class="service-card"><div class="service-icon"><i class="fas fa-faucet"></i></div><h3>Fontanería</h3><p>Instalaciones y reparaciones de fontanería con materiales de alta durabilidad.</p></div>
-    </div>
-  </div>
-</section>
-<section id="galeria" style="padding:100px 5%;background:#0a0a0a"><div class="container"><span class="section-label">// Nuestros Trabajos</span><h2 class="section-title">Proyectos <span>Realizados</span></h2><div class="divider"></div><p class="section-sub" style="margin-bottom:50px">Trabajos recientes en Córdoba y provincia.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px"><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Reforma Baño</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Renovación completa con ducha italiana</p></div></div><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Reforma Cocina</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Cocina moderna con isla central</p></div></div><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Reforma Integral</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Vivienda completa renovada</p></div></div><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Pintura Decorativa</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Técnicas decorativas de lujo</p></div></div><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Suelos</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Instalación porcelánico premium</p></div></div><div style="position:relative;border-radius:12px;overflow:hidden;height:250px;border:1px solid rgba(201,162,39,.2)"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:20px"><span style="color:#c9a227;font-size:.75rem;text-transform:uppercase;letter-spacing:1px">Obra Nueva</span><p style="color:#fff;font-size:.9rem;margin-top:5px">Construcción vivienda unifamiliar</p></div></div></div></div></section><section id="estadisticas">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat-item"><i class="fas fa-hard-hat"></i><span class="stat-num">+500</span><span class="stat-lbl">Proyectos Completados</span></div>
-      <div class="stat-item"><i class="fas fa-calendar"></i><span class="stat-num">15+</span><span class="stat-lbl">Años de Experiencia</span></div>
-      <div class="stat-item"><i class="fas fa-star"></i><span class="stat-num">98%</span><span class="stat-lbl">Clientes Satisfechos</span></div>
-      <div class="stat-item"><i class="fas fa-users"></i><span class="stat-num">+200</span><span class="stat-lbl">Clientes Activos</span></div>
-    </div>
-  </div>
-</section>
-<section id="nosotros">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-visual">
-        <div class="about-box1" style="background:url(https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800) center/cover no-repeat;border:1px solid rgba(201,162,39,.2)"><div style="background:rgba(0,0,0,.5);width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;border-radius:12px"><i class="fas fa-building" style="font-size:4rem;color:rgba(201,162,39,.6)"></i><span style="color:#fff;font-size:.85rem;letter-spacing:1px;text-transform:uppercase">Empresa de confianza</span></div></div>
-        <div class="about-box2"><span class="big">15+</span><span class="small">Años en Córdoba</span></div>
-      </div>
-      <div class="about-text">
-        <span class="section-label">// Sobre Nosotros</span>
-        <h2>Construimos con <span>Pasión y Calidad</span></h2>
-        <div class="divider"></div>
-        <p>Marciales Constructora es una empresa familiar con más de 15 años de trayectoria en el sector de reformas y construcción en Córdoba y provincia.</p>
-        <p>Nuestro equipo de profesionales altamente cualificados garantiza los mejores resultados en cada proyecto, desde una pequeña reforma hasta una obra integral.</p>
-        <div class="about-features">
-          <div class="about-feature"><i class="fas fa-check"></i>Presupuesto gratuito y sin compromiso</div>
-          <div class="about-feature"><i class="fas fa-check"></i>Materiales de primera calidad</div>
-          <div class="about-feature"><i class="fas fa-check"></i>Garantía en todos nuestros trabajos</div>
-          <div class="about-feature"><i class="fas fa-check"></i>Cumplimiento de plazos garantizado</div>
-        </div>
-        <a href="#contacto" class="btn-gold" style="display:inline-flex;margin-top:10px"><i class="fas fa-arrow-right"></i>Solicitar Presupuesto</a>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="contacto">
-  <div class="container">
-    <span class="section-label">// Contacto</span>
-    <h2 class="section-title">Solicita tu <span>Presupuesto</span></h2>
-    <div class="divider"></div>
-    <div class="contact-grid">
-      <div>
-        <p class="section-sub">Cuéntanos tu proyecto y te damos un presupuesto detallado en menos de 24 horas.</p>
-        <div class="contact-info-items">
-          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-phone"></i></div><div class="contact-item-text"><span>Teléfono</span><a href="tel:675135160">675 135 160</a></div></div>
-          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-envelope"></i></div><div class="contact-item-text"><span>Email</span><a href="mailto:marcialesconstructora@gmail.com">marcialesconstructora@gmail.com</a></div></div>
-          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-item-text"><span>Ubicación</span><p>Córdoba, España</p></div></div>
-          <div class="contact-item"><div class="contact-item-icon"><i class="fas fa-clock"></i></div><div class="contact-item-text"><span>Horario</span><p>Lun - Vie: 8:00 - 18:00</p></div></div>
-        </div>
-      </div>
-      <div class="contact-form-box">
-        <h3>Cuéntanos tu Proyecto</h3>
-        <form onsubmit="this.innerHTML='<div style=text-align:center;padding:30px><i class=fas fa-check-circle style=color:#c9a227;font-size:3rem></i><p style=color:#f5f5f0;margin-top:15px;font-size:1.1rem>¡Solicitud enviada!<br><span style=color:#888;font-size:.9rem>Le contactaremos en menos de 24 horas</span></p></div>';return false">
-          <div class="form-row">
-            <div class="form-group"><label>Nombre</label><input type="text" placeholder="Tu nombre" required></div>
-            <div class="form-group"><label>Teléfono</label><input type="tel" placeholder="Tu teléfono" required></div>
-          </div>
-          <div class="form-group"><label>Email</label><input type="email" placeholder="tu@email.com"></div>
-          <div class="form-group"><label>Tipo de Reforma</label><select><option value="">Selecciona...</option><option>Baño</option><option>Cocina</option><option>Integral</option><option>Pintura</option><option>Electricidad</option><option>Fontanería</option><option>Otro</option></select></div>
-          <div class="form-group"><label>Descripción</label><textarea placeholder="Describe tu proyecto..."></textarea></div>
-          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i>Solicitar Presupuesto Gratis</button>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-<footer>
-  <div class="footer-grid">
-    <div>
-      <div class="footer-logo"><i class="fas fa-hard-hat"></i>Marciales Constructora</div>
-      <p class="footer-desc">Empresa familiar con más de 15 años de experiencia en reformas y construcción en Córdoba. Calidad, confianza y profesionalismo.</p>
-      <div class="footer-social">
-        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-        <a href="https://wa.me/34675135160" class="social-link"><i class="fab fa-whatsapp"></i></a>
-      </div>
-    </div>
-    <div>
-      <h4>Servicios</h4>
-      <ul class="footer-links">
-        <li><a href="#servicios"><i class="fas fa-chevron-right"></i>Reformas de Baño</a></li>
-        <li><a href="#servicios"><i class="fas fa-chevron-right"></i>Reformas de Cocina</a></li>
-        <li><a href="#servicios"><i class="fas fa-chevron-right"></i>Reforma Integral</a></li>
-        <li><a href="#servicios"><i class="fas fa-chevron-right"></i>Pintura</a></li>
-        <li><a href="#servicios"><i class="fas fa-chevron-right"></i>Electricidad</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contacto</h4>
-      <div class="footer-contact-list">
-        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>675 135 160</span></div>
-        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>marcialesconstructora@gmail.com</span></div>
-        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Córdoba, España</span></div>
-        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Lun-Vie: 8:00-18:00</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>© 2025 Marciales Constructora. Todos los derechos reservados.</p>
-    <p>Diseñado por <span style="color:#c9a227">Orbit AI</span></p>
-  </div>
-</footer>
-<a href="https://wa.me/34675135160?text=Hola,%20me%20interesa%20un%20presupuesto%20de%20reforma" class="wa-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+body{font:400 17px/1.65 Figtree,system-ui,sans-serif;background:var(--cal);color:var(--tinta)}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12}
+h1{font-size:clamp(2.6rem,6vw,4.8rem)} h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:20px}
+a{color:inherit} img{display:block;max-width:100%}
+.w{max-width:1160px;margin:auto;padding:0 24px}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:16px;height:84px}
+.marca{font:1.35rem Marcellus,serif;text-decoration:none}
+nav{display:flex;gap:28px} nav a{text-decoration:none} nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-block;background:var(--anil);color:#fff;padding:14px 26px;border:0;border-radius:3px;font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--tinta)} .sec{background:none;color:var(--tinta);border:1px solid var(--tinta)} .sec:hover{color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end;padding-top:32px;padding-bottom:88px}
+.hero p{max-width:46ch;margin:24px 0 32px} .botones{display:flex;gap:12px;flex-wrap:wrap}
+.arco{border-radius:999px 999px 0 0;overflow:hidden;background:var(--anil);aspect-ratio:4/5}
+.arco img{width:100%;height:100%;object-fit:cover}
+section{padding:96px 0}
+dl{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+dl div{border-top:1px solid var(--linea);padding:24px 0} dt{font:1.45rem Marcellus,serif}
+.oscuro{background:var(--anil);color:#fff}
+.nota{max-width:60ch;margin-bottom:40px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+figure .foto,figure img{border-radius:999px 999px 0 0;aspect-ratio:3/4;width:100%;object-fit:cover;background:#2b557d}
+figcaption{text-align:center;padding-top:12px;font:1.2rem Marcellus,serif}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+ul{list-style:none;margin-top:24px} li{border-top:1px solid var(--linea);padding:12px 0}
+label{display:block;font-weight:600;margin-bottom:16px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:13px;border:1px solid #9aa5a8;border-radius:3px;background:#fff;color:var(--tinta);font:inherit}
+small{display:block;margin-top:12px}
+.qrs{display:flex;gap:40px;flex-wrap:wrap;justify-content:center;text-align:center} .qrs img{width:200px;border:12px solid #fff}
+footer{background:var(--tinta);color:#fff;padding:48px 0 120px} footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px}
+.flot{position:fixed;bottom:18px;z-index:9;border-radius:50px;padding:13px 20px;font:600 1rem Figtree,sans-serif;box-shadow:0 4px 16px #0004;cursor:pointer;text-decoration:none}
+#wa{right:18px;background:#25d366;color:#08210f} #musica{left:18px;background:var(--albero);color:var(--tinta);border:0}
+#pares{display:grid;gap:40px}.par{display:grid;grid-template-columns:1fr 1fr;gap:12px}.par img{width:100%;aspect-ratio:4/3;object-fit:cover}.par figcaption{text-align:left}
+:focus-visible{outline:3px solid var(--albero);outline-offset:3px}
+@media(max-width:800px){nav{display:none}.hero,.dos,dl{grid-template-columns:1fr}.galeria{grid-template-columns:1fr 1fr;gap:28px 14px}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><a class="marca" href="#">Marciales Constructora</a><nav><a href="#servicios">Servicios</a><a href="#ideas">Ideas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
+<main>
+<div class="w hero"><div><h1>Reformas en Córdoba, de la primera idea a la llave en mano</h1>
+<p>Empresa familiar que reforma baños, cocinas y viviendas completas en Córdoba y provincia. El presupuesto es gratuito y sin compromiso.</p>
+<div class="botones"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn sec" href="tel:+34675135160">Llamar al 675 135 160</a></div></div>
+<div class="arco"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1100&q=80" alt="Imagen de referencia: cocina reformada"></div></div>
+<section id="servicios"><div class="w"><h2>Qué hacemos</h2><dl><div><dt>Baños</dt><dd>Cambio de bañera por ducha, alicatado, sanitarios y muebles a medida.</dd></div><div><dt>Cocinas</dt><dd>Distribución, mobiliario a medida y electrodomésticos integrados.</dd></div><div><dt>Reforma integral</dt><dd>La vivienda completa, con un proyecto propio y un solo responsable de obra.</dd></div><div><dt>Pintura y decoración</dt><dd>Interior y exterior, con acabados decorativos.</dd></div><div><dt>Electricidad</dt><dd>Instalaciones completas, domótica y certificados.</dd></div><div><dt>Fontanería</dt><dd>Instalaciones nuevas y reparaciones.</dd></div></dl></div></section>
+<section id="obras" hidden><div class="w"><h2>Antes y después</h2><div id="pares"></div></div></section>
+<section id="ideas" class="oscuro"><div class="w"><h2>Ideas para tu reforma</h2><p class="nota">Imágenes de referencia para inspirarte. No son obras realizadas por nosotros.</p><div class="galeria"><figure><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" alt="Imagen de referencia: baño" loading="lazy"><figcaption>Baño</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Imagen de referencia: cocina" loading="lazy"><figcaption>Cocina</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80" alt="Imagen de referencia: vivienda completa" loading="lazy"><figcaption>Vivienda completa</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80" alt="Imagen de referencia: pintura" loading="lazy"><figcaption>Pintura</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Imagen de referencia: suelos" loading="lazy"><figcaption>Suelos</figcaption></figure></div></div></section>
+<section id="nosotros"><div class="w dos"><div class="arco"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=80" alt="Imagen de referencia: trabajos de reforma" loading="lazy"></div>
+<div><h2>Una empresa familiar de Córdoba</h2><p>Hablas siempre con quien responde de tu obra, tanto en un cambio de baño como en una reforma integral.</p>
+<ul><li>Presupuesto gratuito y sin compromiso</li><li>Materiales de primera calidad</li><li>Garantía en los trabajos</li><li>Compromiso con los plazos</li></ul></div></div></section>
+<section id="preguntas"><div class="w"><h2>Preguntas frecuentes sobre reformas en Córdoba</h2><dl><div><dt>¿En qué zona trabajáis?</dt><dd>En Córdoba capital y provincia.</dd></div><div><dt>¿Cuánto cuesta el presupuesto?</dt><dd>El presupuesto es gratuito y sin compromiso.</dd></div><div><dt>¿Qué reformas hacéis?</dt><dd>Baños, cocinas, reformas integrales, pintura y decoración, electricidad y fontanería.</dd></div><div><dt>¿Cómo pido presupuesto?</dt><dd>Por WhatsApp o teléfono en el 675 135 160, o por correo en marcialesconstructora@gmail.com.</dd></div></dl></div></section>
+<section id="contacto"><div class="w dos"><div><h2>Cuéntanos tu proyecto</h2><p>Rellena los datos y se abrirá WhatsApp con el mensaje preparado. Solo tienes que pulsar enviar.</p>
+<ul><li><a href="tel:+34675135160">675 135 160</a></li><li><a href="mailto:marcialesconstructora@gmail.com">marcialesconstructora@gmail.com</a></li><li>Córdoba, lunes a viernes de 8:00 a 18:00</li></ul></div>
+<form id="f"><label>Nombre<input name="nombre" required autocomplete="name"></label><label>Tipo de reforma<select name="tipo"><option>Baños</option><option>Cocinas</option><option>Reforma integral</option><option>Pintura y decoración</option><option>Electricidad</option><option>Fontanería</option><option>Otro</option></select></label>
+<label>Qué necesitas<textarea name="texto" rows="4" required></textarea></label><button class="btn">Continuar en WhatsApp</button>
+<small>Esta web no guarda tus datos. Se envían por WhatsApp solo si pulsas enviar, y los usamos para preparar tu presupuesto.</small></form></div></section>
+<section id="qr-marciales" class="oscuro"><div class="w"><div class="qrs"><div><img src="qr/qr-whatsapp.png" alt="QR de WhatsApp"><p>Escríbenos por WhatsApp</p></div><div><img src="qr/qr-servicios.png" alt="QR de servicios"><p>Mira nuestros servicios</p></div></div></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Marciales Constructora</span><span>Diseñado por Orbit AI</span></div></footer>
+<audio id="a" src="musica/bach-preludio-do-mayor.mp3" loop preload="none"></audio>
+<button class="flot" id="musica" aria-pressed="false">Escuchar música</button>
+<a class="flot" id="wa" href="https://wa.me/34675135160?text=Hola,%20me%20interesa%20un%20presupuesto%20de%20reforma" target="_blank" rel="noopener">WhatsApp</a>
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'})})});
-const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.style.opacity='1',e.target.style.transform='translateY(0)'})},{threshold:0.1});
-document.querySelectorAll('.service-card,.stat-item,.contact-item').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(30px)';el.style.transition='opacity 0.6s ease, transform 0.6s ease';obs.observe(el)});
-</script>
-<!-- qr-marciales -->
-<style>
-#qr-marciales{background:#fff;color:#222;text-align:center;padding:48px 16px;font-family:inherit}
-#qr-marciales h2{margin:0 0 8px}
-#qr-marciales .qrs{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;margin-top:24px}
-#qr-marciales .qrs div{max-width:220px}
-#qr-marciales img{width:100%;height:auto;border:1px solid #ddd;border-radius:8px}
-.wa-flotante{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:9999}
-</style>
-<section id="qr-marciales">
-<h2>Escanea y contacta</h2>
-<p>Apunta con la cámara de tu móvil.</p>
-<div class="qrs">
-<div><img src="qr/qr-whatsapp.png" alt="QR para escribirnos por WhatsApp"><p>Escríbenos por WhatsApp</p></div>
-<div><img src="qr/qr-servicios.png" alt="QR para ver nuestros servicios"><p>Mira nuestros servicios</p></div>
-</div>
-</section>
-<a class="wa-flotante" href="https://wa.me/34675135160?text=Hola,%20me%20interesa%20un%20presupuesto%20de%20reforma" target="_blank" rel="noopener">WhatsApp</a>
-</body>
-</html>
+const a=document.getElementById('a'),m=document.getElementById('musica');a.volume=.5;
+m.onclick=()=>a.paused?a.play():a.pause();
+a.onplay=()=>{m.textContent='Pausar música';m.setAttribute('aria-pressed','true')};
+a.onpause=()=>{m.textContent='Escuchar música';m.setAttribute('aria-pressed','false')};
+(async()=>{
+const carga=(t,n)=>new Promise(ok=>{const i=new Image();i.alt=`${t==='antes'?'Antes':'Después'} de la reforma ${n}`;i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=`obras/${t}-${n}.jpg`});
+for(let n=1;n<=12;n++){const [x,y]=await Promise.all([carga('antes',n),carga('despues',n)]);if(!x||!y)continue;
+const p=document.createElement('div');p.className='par';
+for(const [i,t] of [[x,'Antes'],[y,'Después']]){const g=document.createElement('figure'),c=document.createElement('figcaption');c.textContent=t;g.append(i,c);p.append(g)}
+document.getElementById('pares').append(p);document.getElementById('obras').hidden=false}
+})();
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+location.href='https://wa.me/34675135160?text='+encodeURIComponent(`Hola, soy ${d.get('nombre')}. Quiero un presupuesto (${d.get('tipo')}): ${d.get('texto')}`)};
+</script></body></html>
