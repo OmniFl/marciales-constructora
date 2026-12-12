@@ -287,5 +287,23 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click'
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.style.opacity='1',e.target.style.transform='translateY(0)'})},{threshold:0.1});
 document.querySelectorAll('.service-card,.stat-item,.contact-item').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(30px)';el.style.transition='opacity 0.6s ease, transform 0.6s ease';obs.observe(el)});
 </script>
+<!-- qr-marciales -->
+<style>
+#qr-marciales{background:#fff;color:#222;text-align:center;padding:48px 16px;font-family:inherit}
+#qr-marciales h2{margin:0 0 8px}
+#qr-marciales .qrs{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;margin-top:24px}
+#qr-marciales .qrs div{max-width:220px}
+#qr-marciales img{width:100%;height:auto;border:1px solid #ddd;border-radius:8px}
+.wa-flotante{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:9999}
+</style>
+<section id="qr-marciales">
+<h2>Escanea y contacta</h2>
+<p>Apunta con la cámara de tu móvil.</p>
+<div class="qrs">
+<div><img src="qr/qr-whatsapp.png" alt="QR para escribirnos por WhatsApp"><p>Escríbenos por WhatsApp</p></div>
+<div><img src="qr/qr-servicios.png" alt="QR para ver nuestros servicios"><p>Mira nuestros servicios</p></div>
+</div>
+</section>
+<a class="wa-flotante" href="https://wa.me/34675135160?text=Hola,%20me%20interesa%20un%20presupuesto%20de%20reforma" target="_blank" rel="noopener">WhatsApp</a>
 </body>
 </html>
