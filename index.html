@@ -43,8 +43,13 @@ footer{background:var(--tinta);color:#fff;padding:48px 0 120px} footer .w{displa
 .flot{position:fixed;bottom:18px;z-index:9;border-radius:50px;padding:13px 20px;font:600 1rem Figtree,sans-serif;box-shadow:0 4px 16px #0004;cursor:pointer;text-decoration:none}
 #wa{right:18px;background:#25d366;color:#08210f} #musica{left:18px;background:var(--albero);color:var(--tinta);border:0}
 #pares{display:grid;gap:40px}.par{display:grid;grid-template-columns:1fr 1fr;gap:12px}.par img{width:100%;aspect-ratio:4/3;object-fit:cover}.par figcaption{text-align:left}
+.galeria{display:flex;gap:20px;overflow-x:auto;padding:26px 0;scrollbar-width:none;border-block:1px solid #ffffff44}
+.galeria figure{flex:0 0 min(300px,72vw)}.galeria img,#pares img{cursor:zoom-in}
+.control{margin-top:20px}.oscuro .control{color:#fff;border-color:#fff}
+dialog{margin:auto;border:0;background:#0b151c;color:#fff;padding:16px;max-width:94vw;text-align:center}dialog::backdrop{background:#000d}
+dialog img{max-height:78vh;margin:0 auto 12px}
 :focus-visible{outline:3px solid var(--albero);outline-offset:3px}
-@media(max-width:800px){nav{display:none}.hero,.dos,dl{grid-template-columns:1fr}.galeria{grid-template-columns:1fr 1fr;gap:28px 14px}section{padding:64px 0}}
+@media(max-width:800px){nav{display:none}.hero,.dos,dl{grid-template-columns:1fr}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="w"><a class="marca" href="#">Marciales Constructora</a><nav><a href="#servicios">Servicios</a><a href="#ideas">Ideas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
@@ -55,7 +60,8 @@ footer{background:var(--tinta);color:#fff;padding:48px 0 120px} footer .w{displa
 <div class="arco"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1100&q=80" alt="Imagen de referencia: cocina reformada"></div></div>
 <section id="servicios"><div class="w"><h2>Qué hacemos</h2><dl><div><dt>Baños</dt><dd>Cambio de bañera por ducha, alicatado, sanitarios y muebles a medida.</dd></div><div><dt>Cocinas</dt><dd>Distribución, mobiliario a medida y electrodomésticos integrados.</dd></div><div><dt>Reforma integral</dt><dd>La vivienda completa, con un proyecto propio y un solo responsable de obra.</dd></div><div><dt>Pintura y decoración</dt><dd>Interior y exterior, con acabados decorativos.</dd></div><div><dt>Electricidad</dt><dd>Instalaciones completas, domótica y certificados.</dd></div><div><dt>Fontanería</dt><dd>Instalaciones nuevas y reparaciones.</dd></div></dl></div></section>
 <section id="obras" hidden><div class="w"><h2>Antes y después</h2><div id="pares"></div></div></section>
-<section id="ideas" class="oscuro"><div class="w"><h2>Ideas para tu reforma</h2><p class="nota">Imágenes de referencia para inspirarte. No son obras realizadas por nosotros.</p><div class="galeria"><figure><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" alt="Imagen de referencia: baño" loading="lazy"><figcaption>Baño</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Imagen de referencia: cocina" loading="lazy"><figcaption>Cocina</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80" alt="Imagen de referencia: vivienda completa" loading="lazy"><figcaption>Vivienda completa</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80" alt="Imagen de referencia: pintura" loading="lazy"><figcaption>Pintura</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Imagen de referencia: suelos" loading="lazy"><figcaption>Suelos</figcaption></figure></div></div></section>
+<section id="ideas" class="oscuro"><div class="w"><h2>Ideas para tu reforma</h2><p class="nota">Imágenes de referencia para inspirarte. No son obras realizadas por nosotros.</p><div class="galeria"><figure><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" alt="Imagen de referencia: baño" loading="lazy"><figcaption>Baño</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Imagen de referencia: cocina" loading="lazy"><figcaption>Cocina</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80" alt="Imagen de referencia: vivienda completa" loading="lazy"><figcaption>Vivienda completa</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80" alt="Imagen de referencia: pintura" loading="lazy"><figcaption>Pintura</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Imagen de referencia: suelos" loading="lazy"><figcaption>Suelos</figcaption></figure></div><button type="button" class="btn sec control" id="parar">Detener carrete</button></div></section>
+<dialog id="visor"><img alt=""><form method="dialog"><button class="btn">Cerrar</button></form></dialog>
 <section id="nosotros"><div class="w dos"><div class="arco"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=80" alt="Imagen de referencia: trabajos de reforma" loading="lazy"></div>
 <div><h2>Una empresa familiar de Córdoba</h2><p>Hablas siempre con quien responde de tu obra, tanto en un cambio de baño como en una reforma integral.</p>
 <ul><li>Presupuesto gratuito y sin compromiso</li><li>Materiales de primera calidad</li><li>Garantía en los trabajos</li><li>Compromiso con los plazos</li></ul></div></div></section>
@@ -83,6 +89,18 @@ const p=document.createElement('div');p.className='par';
 for(const [i,t] of [[x,'Antes'],[y,'Después']]){const g=document.createElement('figure'),c=document.createElement('figcaption');c.textContent=t;g.append(i,c);p.append(g)}
 document.getElementById('pares').append(p);document.getElementById('obras').hidden=false}
 })();
+const tira=document.querySelector('.galeria'),parar=document.getElementById('parar'),visor=document.getElementById('visor');
+const originales=[...tira.children];
+originales.forEach(f=>{const c=f.cloneNode(true);c.setAttribute('aria-hidden','true');tira.append(c)});
+let mueve=!matchMedia('(prefers-reduced-motion:reduce)').matches,pausa=0,x=0,antes=0;
+const rotulo=()=>parar.textContent=mueve?'Detener carrete':'Mover carrete';rotulo();
+parar.onclick=()=>{mueve=!mueve;rotulo()};
+['pointerdown','pointermove','wheel','touchmove'].forEach(e=>tira.addEventListener(e,()=>pausa=performance.now()+2500,{passive:true}));
+requestAnimationFrame(function paso(t){const d=Math.min(t-antes,50);antes=t;
+if(mueve&&!visor.open&&t>pausa){const vuelta=tira.children[originales.length].offsetLeft-tira.children[0].offsetLeft;x=(x+d*.04)%vuelta;tira.scrollLeft=x}else x=tira.scrollLeft;
+requestAnimationFrame(paso)});
+document.addEventListener('click',e=>{if(!e.target.matches('.galeria img,#pares img'))return;
+const v=visor.querySelector('img');v.src=e.target.src;v.alt=e.target.alt;visor.showModal();a.play().catch(()=>{})});
 document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
 location.href='https://wa.me/34675135160?text='+encodeURIComponent(`Hola, soy ${d.get('nombre')}. Quiero un presupuesto (${d.get('tipo')}): ${d.get('texto')}`)};
 </script></body></html>
