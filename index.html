@@ -51,13 +51,20 @@ dialog img{max-height:78vh;margin:0 auto 12px}
 :focus-visible{outline:3px solid var(--albero);outline-offset:3px}
 @media(max-width:800px){nav{display:none}.hero,.dos,dl{grid-template-columns:1fr}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{gap:80px;align-items:center;padding-top:40px;padding-bottom:104px}
+.hero h1{font-size:clamp(2.5rem,4.8vw,4.1rem);line-height:1.16}
+.portada{width:100%;max-width:480px;justify-self:end}
+.portada .arco{border:1px solid #a8823f;padding:12px;background:none;box-shadow:0 30px 60px -30px #14222b66}
+.portada .arco img{border-radius:999px 999px 0 0}
+figure.portada figcaption{font:400 .85rem Figtree,system-ui,sans-serif;text-align:right;color:#5b686e}
+@media(max-width:800px){.hero{gap:44px;padding-bottom:64px}.portada{justify-self:center}}
 </style></head><body>
 <header><div class="w"><a class="marca" href="#">Marciales Constructora</a><nav><a href="#servicios">Servicios</a><a href="#obras">Antes y después</a><a href="#ideas">Ideas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
 <main>
 <div class="w hero"><div><h1>Reformas en Córdoba, de la primera idea a la llave en mano</h1>
 <p>Empresa familiar que reforma baños, cocinas y viviendas completas en Córdoba y provincia. El presupuesto es gratuito y sin compromiso.</p>
 <div class="botones"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn sec" href="tel:+34675135160">Llamar al 675 135 160</a></div></div>
-<div class="arco"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1100&q=80" alt="Imagen de referencia: cocina reformada"></div></div>
+<figure class="portada"><div class="arco"><img src="portada.jpg" alt="Salón de doble altura con escalera y chimenea de mármol"></div><figcaption>Imagen ilustrativa</figcaption></figure></div>
 <section id="servicios"><div class="w"><h2>Qué hacemos</h2><dl><div><dt>Baños</dt><dd>Cambio de bañera por ducha, alicatado, sanitarios y muebles a medida.</dd></div><div><dt>Cocinas</dt><dd>Distribución, mobiliario a medida y electrodomésticos integrados.</dd></div><div><dt>Reforma integral</dt><dd>La vivienda completa, con un proyecto propio y un solo responsable de obra.</dd></div><div><dt>Pintura y decoración</dt><dd>Interior y exterior, con acabados decorativos.</dd></div><div><dt>Electricidad</dt><dd>Instalaciones completas, domótica y certificados.</dd></div><div><dt>Fontanería</dt><dd>Instalaciones nuevas y reparaciones.</dd></div></dl></div></section>
 <section id="obras" hidden><div class="w"><h2>Antes y después</h2><p class="nota">Imágenes ilustrativas de referencia. No son obras realizadas por nosotros. Pulsa una para ampliarla.</p><div id="pares"></div></div></section>
 <section id="ideas" class="oscuro"><div class="w"><h2>Ideas para tu reforma</h2><p class="nota">Imágenes de referencia para inspirarte. No son obras realizadas por nosotros.</p><div class="galeria"><figure><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80" alt="Imagen de referencia: baño" loading="lazy"><figcaption>Baño</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Imagen de referencia: cocina" loading="lazy"><figcaption>Cocina</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80" alt="Imagen de referencia: vivienda completa" loading="lazy"><figcaption>Vivienda completa</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14?w=800&q=80" alt="Imagen de referencia: pintura" loading="lazy"><figcaption>Pintura</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Imagen de referencia: suelos" loading="lazy"><figcaption>Suelos</figcaption></figure></div><button type="button" class="btn sec control" id="parar">Detener carrete</button></div></section>
